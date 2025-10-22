@@ -1,0 +1,92 @@
+{
+    "name": "Akbar Jan Business Setup Services",
+    "description": "Professional business setup services website for Dubai, UAE",
+    "type": "static",
+    "framework": "html",
+    "build": {
+        "command": "",
+        "directory": ".",
+        "environment": "production"
+    },
+    "deployment": {
+        "platforms": {
+            "netlify": {
+                "build_command": "",
+                "publish_directory": ".",
+                "node_version": "18",
+                "environment_variables": {
+                    "NODE_ENV": "production"
+                }
+            },
+            "vercel": {
+                "framework": null,
+                "buildCommand": "",
+                "outputDirectory": ".",
+                "installCommand": ""
+            },
+            "github_pages": {
+                "source": "root",
+                "branch": "main"
+            }
+        }
+    },
+    "seo": {
+        "sitemap": "sitemap.xml",
+        "robots": "robots.txt",
+        "structured_data": true,
+        "meta_tags": true,
+        "open_graph": true,
+        "twitter_cards": true
+    },
+    "performance": {
+        "compression": true,
+        "caching": true,
+        "image_optimization": true,
+        "minification": false
+    },
+    "analytics": {
+        "google_analytics": "GA_MEASUREMENT_ID",
+        "google_search_console": "YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE",
+        "bing_webmaster": "YOUR_BING_VERIFICATION_CODE"
+    },
+    "pwa": {
+        "enabled": true,
+        "manifest": "manifest.json",
+        "service_worker": false,
+        "offline_support": false
+    },
+    "security": {
+        "https_redirect": true,
+        "security_headers": true,
+        "content_security_policy": false
+    },
+    "contact": {
+        "email": "info@akbarjan.com",
+        "phone": "+971-50-123-4567",
+        "whatsapp": "971501234567",
+        "location": "Dubai, UAE"
+    },
+    "domain": {
+        "primary": "www.akbarjan.com",
+        "redirect_www": true,
+        "ssl": true
+    },
+    "files": {
+        "required": [
+            "index.html",
+            "robots.txt",
+            "sitemap.xml",
+            "manifest.json",
+            ".htaccess"
+        ],
+        "images": [
+            "hero.jpg",
+            "about.jpg",
+            "services1.jpg",
+            "services2.jpg",
+            "services3.jpg",
+            "testimonials.jpg",
+            "contact.jpg"
+        ]
+    }
+}

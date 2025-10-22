@@ -1,0 +1,209 @@
+/* Akbar Jan Business Setup Services - External Styles */
+
+/* NEW Modern Color Palette: Deep Purple, Emerald Green, and Orange Accent */
+:root {
+    --primary-dark: #4A148C; /* Deep Purple - Trust, Expertise, Luxury */
+    --primary-light: #00C853; /* Emerald Green - Innovation, Growth, Success */
+    --accent-gold: #FF6F00; /* Bright Orange/Gold - Focus, CTA */
+    --text-color: #1F2937;
+    --bg-light: #F8F9FA;
+    --poppins: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--poppins);
+    color: var(--text-color);
+    background-color: white;
+    scroll-behavior: smooth;
+}
+
+/* Custom utility for sophisticated shadows */
+.shadow-modern {
+    box-shadow: 0 15px 30px -10px rgba(74, 20, 140, 0.15); /* Shadow adjusted to primary dark color */
+}
+
+.shadow-card {
+    box-shadow: 0 5px 15px -5px rgba(0, 200, 83, 0.2); /* Shadow adjusted to primary light color */
+}
+
+/* Sticky Navigation Bar Styling */
+.sticky-nav {
+    transition: all 0.3s ease-in-out;
+    background-color: white;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+/* Animation Classes */
+.animate-fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.section-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Text Gradients (Modern Look) */
+.text-gradient {
+    background: linear-gradient(90deg, var(--primary-light), var(--accent-gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Base64 Images as CSS Variables for Re-use (USING LATEST CONTENTFETCHIDS) */
+:root {
+    /* hero.jpg - Business consultant team in Dubai */
+    --img-hero: url('hero.jpg');
+    /* about.jpg - Modern Dubai office with consultant and clients */
+    --img-about: url('about.jpg');
+    /* services1.jpg - Trade license papers */
+    --img-services1: url('services1.jpg');
+    /* services2.jpg - UAE visa documents */
+    --img-services2: url('services2.jpg');
+    /* services3.jpg - Modern coworking office space */
+    --img-services3: url('services3.jpg');
+    /* testimonials.jpg - Clients shaking hands with consultants */
+    --img-testimonials: url('testimonials.jpg');
+    /* contact.jpg - Dubai cityscape background for map */
+    --img-contact: url('contact.jpg');
+}
+
+/* Applying the testimonial background image via CSS */
+#testimonials .bg-image-overlay {
+    background-image: var(--img-testimonials);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Applying the contact background image via CSS */
+#contact .map-bg {
+    background-image: var(--img-contact);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Component-specific styles extracted from inline styles */
+
+/* Hero Section */
+.hero-title-primary {
+    color: var(--primary-dark);
+}
+
+.hero-title-accent {
+    color: var(--primary-light);
+}
+
+.hero-cta-button {
+    background-color: var(--primary-light);
+    box-shadow: 0 8px 15px -5px rgba(0, 200, 83, 0.4);
+}
+
+.hero-delay-animation {
+    transition-delay: 0.2s;
+}
+
+/* About Section */
+.about-title {
+    color: var(--primary-dark);
+}
+
+.about-check-icon {
+    color: var(--primary-light);
+}
+
+.about-delay-animation {
+    transition-delay: 0.2s;
+}
+
+/* Services Section */
+.services-bg {
+    background-color: var(--bg-light);
+}
+
+.services-title {
+    color: var(--primary-dark);
+}
+
+.services-icon {
+    color: var(--primary-light);
+}
+
+.services-link {
+    color: var(--primary-light);
+}
+
+.services-card-delay-1 {
+    transition-delay: 0.1s;
+}
+
+.services-card-delay-2 {
+    transition-delay: 0.2s;
+}
+
+/* Testimonials Section */
+.testimonials-bg {
+    background-color: var(--primary-dark);
+}
+
+.testimonials-subtitle {
+    color: var(--accent-gold);
+}
+
+.testimonials-accent-dot {
+    background-color: var(--accent-gold);
+}
+
+.testimonials-card-delay-1 {
+    transition-delay: 0.1s;
+    border-top: 4px solid var(--accent-gold);
+}
+
+.testimonials-card-delay-2 {
+    transition-delay: 0.2s;
+    border-top: 4px solid var(--primary-light);
+}
+
+/* Contact Section */
+.contact-title {
+    color: var(--primary-dark);
+}
+
+.contact-icon {
+    color: var(--primary-light);
+}
+
+.contact-button {
+    background-color: var(--primary-light);
+    box-shadow: 0 4px 10px rgba(0, 200, 83, 0.5);
+}
+
+.contact-delay-animation {
+    transition-delay: 0.2s;
+}
+
+/* Footer */
+.footer-bg {
+    background-color: var(--primary-dark);
+}
+
+/* Newsletter Modal */
+.newsletter-modal-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.newsletter-icon {
+    color: var(--accent-gold);
+}
+
+.newsletter-button {
+    background-color: var(--primary-light);
+}
+
+/* Additional classes for testimonials section */
+.testimonials-subtitle {
+    color: var(--accent-gold);
+}
